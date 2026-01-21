@@ -1,0 +1,32 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;   /* horizontal center */
+            align-items: center;       /* vertical center */
+            height: 100vh;
+            font-family: Arial;
+        }
+        form {
+            border: 1px solid #ccc;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+<form>
+    <h2>Student Registration Form</h2>
+    <label>Name:</label><br>
+    <input type="text" required pattern="[A-Za-z ]{3,}"><br><br>
+    <label>Email:</label><br>
+    <input type="email" required><br><br>
+    <label>Age:</label><br>
+    <input type="number" min="18" max="60" required><br><br>
+    <button type="submit">Register</button>
+</form>
+</body>
+</html>
